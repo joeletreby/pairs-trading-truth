@@ -1,0 +1,4 @@
+target/
+__pycache__/
+pairs_trading_truth_cpp
+pairs_trading_truth_rs

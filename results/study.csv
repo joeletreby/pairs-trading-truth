@@ -1,0 +1,5 @@
+market,bar,found,truly_paired,backtest_sharpe,later_sharpe,later_sharpe_after_costs,worlds_traded
+no real pairs,usual,91.0633,0.0000,4.6527,0.0396,0.0020,300
+no real pairs,strict,0.0467,0.0000,2.3784,-0.3528,-0.3734,9
+10 real pairs,usual,134.0600,10.0000,8.1285,7.0423,6.5500,300
+10 real pairs,strict,9.8733,9.7767,8.0917,7.0765,6.5809,300
